@@ -147,6 +147,21 @@ footer {
     K.S. Computer Training Institute
     <p>Thank You for Visiting!</p>
 </footer>
+    <h2>Live Date & Time</h2>
+
+<h3 id="clock"></h3>
+
+<script>
+function showTime() {
+    let now = new Date();
+
+    document.getElementById("clock").innerHTML =
+    now.toLocaleString();
+}
+
+setInterval(showTime, 1000);
+showTime();
+</script>
 
 </body>
 </html>
